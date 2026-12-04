@@ -10,36 +10,22 @@
 
 ---
 
-## 🛠 Tech Stack
+## 🚀 Featured Project
 
-### Languages
+### [📚 LibraryManagement](https://github.com/deusvu1t/LibraryManagement)
 
-![.NET, C#, and Python](https://skillicons.dev/icons?i=dotnet,cs,python)
+An ASP.NET Core API for a library. Checking out a book reduces its available copies, and returning it restores a copy. The API rejects checkouts for inactive members and returns `409 Conflict` if a book has already been returned.
 
-### Tools
+C# · ASP.NET Core (.NET 11) · EF Core · PostgreSQL · NUnit
 
-![Git, Visual Studio, VS Code, and PostgreSQL](https://skillicons.dev/icons?i=git,visualstudio,vscode,postgres)
-
-### Testing
-
-NUnit · pytest · Playwright · Selenium · Postman · Allure
-
----
-
-## 🚀 Featured Projects
-
-### ASP.NET Core
-
-| Project | Description | Stack |
-| --- | --- | --- |
-| [📚 LibraryManagement](https://github.com/deusvu1t/LibraryManagement) | REST API for managing library books, authors, members, and loans, with filtering, sorting, pagination, JSON Patch, FluentValidation, Problem Details, and integration tests (NUnit + WebApplicationFactory) | C# · ASP.NET Core (.NET 11) · EF Core · PostgreSQL · NUnit |
+[Loan service](https://github.com/deusvu1t/LibraryManagement/blob/master/LibraryManagement.Api/Services/LoansService.cs) · [Integration tests for categories](https://github.com/deusvu1t/LibraryManagement/blob/master/LibraryManagement.IntegrationTests/CategoriesTests.cs) · [Setup and API examples](https://github.com/deusvu1t/LibraryManagement#readme)
 
 ### Test Automation
 
-| Project                                                                            | Description                                                                                             | Stack                                       |
-| ---------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------- | ------------------------------------------- |
-| [🛒 Toolshop Autotests](https://github.com/deusvu1t/toolshop-autotests) | UI and API test automation for practicesoftwaretesting.com: 53 UI tests (Playwright, Page Object) and 12 API tests (httpx, JSON schema validation), with Allure reports and CI via GitHub Actions | Playwright · httpx · pytest · Allure · GitHub Actions |
-| [🍕 Pizzeria Autotests](https://github.com/deusvu1t/Pizzeria-Autotests-Selenium)   | UI test automation for a pizzeria web app: Page Object, Allure reports, screenshots on failure, CI via GitHub Actions | Selenium · pytest · Allure · GitHub Actions |
+| Project | What it covers |
+| --- | --- |
+| [🛒 Toolshop Autotests](https://github.com/deusvu1t/toolshop-autotests) | 53 Playwright UI tests and 12 API tests with pytest and httpx. The API suite covers authentication, brand CRUD, product search, and pagination. Tests run in GitHub Actions. |
+| [🍕 Pizzeria Autotests](https://github.com/deusvu1t/Pizzeria-Autotests-Selenium) | Selenium UI tests using page objects, with Allure reports, screenshots on failure, and CI via GitHub Actions. |
 
 ---
 
