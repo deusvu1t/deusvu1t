@@ -39,7 +39,7 @@ NUnit · pytest · Playwright · Selenium · Postman · Allure
 | Project                                                                            | Description                                                                                             | Stack                                       |
 | ---------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------- | ------------------------------------------- |
 | [🛒 Toolshop Autotests](https://github.com/deusvu1t/toolshop-autotests) | UI and API test automation for practicesoftwaretesting.com: 53 UI tests (Playwright, Page Object) and 12 API tests (httpx, JSON schema validation), with Allure reports and CI via GitHub Actions | Playwright · httpx · pytest · Allure · GitHub Actions |
-| [🍕 Pizzeria Autotests](https://github.com/deusvu1t/Pizzeria-Autotests-Selenium)   | UI test automation for a web app — POM, Allure reports, screenshot on failure, CI/CD via GitHub Actions | Selenium · pytest · Allure · GitHub Actions |
+| [🍕 Pizzeria Autotests](https://github.com/deusvu1t/Pizzeria-Autotests-Selenium)   | UI test automation for a pizzeria web app: Page Object, Allure reports, screenshots on failure, CI via GitHub Actions | Selenium · pytest · Allure · GitHub Actions |
 
 ---
 
